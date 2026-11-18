@@ -64,7 +64,7 @@ make
 
 ### MNIST data
 
-The MNIST dataset files are not included in this repository because of their size. Download them from [yann.lecun.com/exdb/mnist](http://yann.lecun.com/exdb/mnist/) and place them in the `Mnist/` folder.
+The MNIST dataset files are included in this repository. but you can also Download them from [yann.lecun.com/exdb/mnist](http://yann.lecun.com/exdb/mnist/).
 
 ## Roadmap
 
