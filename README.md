@@ -1,4 +1,3 @@
-<img width="1366" height="736" alt="Screenshot from 2026-11-18 13-20-31" src="https://github.com/user-attachments/assets/e3d33e03-4682-4fd4-b59e-46a848f83546" />
 # Revea
 
 A neural network framework written **from scratch in C++**, with no external ML libraries. Everything from the matrix maths to the training loop is implemented by hand under the `Revea` namespace.
@@ -89,6 +88,10 @@ The MNIST dataset files are not included in this repository because of their siz
 Software developer, Zambia
 C++ · Python · Rust · JavaScript · PHP
 GitHub: [@IsaacK-ux](https://github.com/IsaacK-ux)
+
+## Images
+
+<img width="1366" height="736" alt="Screenshot from 2026-11-18 13-20-31" src="https://github.com/user-attachments/assets/e3d33e03-4682-4fd4-b59e-46a848f83546" />
 
 ## License
 
