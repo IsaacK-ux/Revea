@@ -19,7 +19,7 @@ I built Revea to understand how neural networks actually work, instead of relyin
 
 | Task | Dataset | Result |
 |------|---------|--------|
-| Digit classification | MNIST | ~94% test accuracy |
+| Digit classification | MNIST | ~97% test accuracy |
 | Next-character prediction | *Alice in Wonderland* | Generates text character by character |
 
 <!-- Add a screenshot or GIF of your training output here:
