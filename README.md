@@ -70,7 +70,7 @@ The MNIST dataset files are included in this repository. but you can also Downlo
 
 - [x] Single neuron
 - [x] Matrix-based MLP
-- [x] MNIST classification (~94%)
+- [x] MNIST classification (~97%)
 - [x] Character-level text predictor
 - [ ] Attention mechanism (Query / Key / Value)
 - [ ] Transformer blocks for conversational output
