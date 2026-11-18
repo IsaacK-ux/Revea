@@ -1,3 +1,4 @@
+![Uploading Screenshot from 2026-11-18 13-20-31.png…]()
 # Revea
 
 A neural network framework written **from scratch in C++**, with no external ML libraries. Everything from the matrix maths to the training loop is implemented by hand under the `Revea` namespace.
